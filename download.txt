@@ -2,3 +2,5 @@ curl -L https://github.com/peass-ng/PEASS-ng/releases/latest/download/linpeas.sh
 
 
 wget https://raw.githubusercontent.com/mzet-/linux-exploit-suggester/master/linux-exploit-suggester.sh -O les.sh
+
+https://raw.githubusercontent.com/rebootuser/LinEnum/refs/heads/master/LinEnum.sh
